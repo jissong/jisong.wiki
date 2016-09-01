@@ -3,14 +3,14 @@
 Bin counting 에서 signal 밑부분 빼지 않고 했을경우
 
 #######  Default Cut and Fit variation Start
-# Events passing PhysSelection Cuts = 4.95895e+07
-# MC Events passing PhysSelection Cuts = 9.7725e+06
-# Events passing PhysSel + Vz Cut + PileUp Cut = 4.30407e+07
-# MC Events passing Zvertex and PhysSelection Cuts = 8.14097e+06
-# Events in 0 - 80% = 4.89552e+07
-# Events in 0 - 10% = 2.35564e+07
-# Events in 10 - 40% = 1.90594e+07
-# Events in 40 - 80% = 8.84012e+06
+ Events passing PhysSelection Cuts = 4.95895e+07
+ MC Events passing PhysSelection Cuts = 9.7725e+06
+ Events passing PhysSel + Vz Cut + PileUp Cut = 4.30407e+07
+ MC Events passing Zvertex and PhysSelection Cuts = 8.14097e+06
+ Events in 0 - 80% = 4.89552e+07
+ Events in 0 - 10% = 2.35564e+07
+ Events in 10 - 40% = 1.90594e+07
+ Events in 40 - 80% = 8.84012e+06
 Corrected # Events in 0 - 80% = 4.46236e+07
 Corrected # Events in 0 - 10% = 5.57795e+06
 Corrected # Events in 10 - 40% = 1.72916e+07
